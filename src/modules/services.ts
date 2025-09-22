@@ -47,7 +47,7 @@ if (import.meta.env.DEV) {
 } else {
   // Make sure first request can be successful
   axios.interceptors.request.use(async function (config) {
-    if (!config.headers) config.headers = {}
+    // if (!config.headers) config.headers = {}
     if (config.url?.includes('/service/') && !Object.keys(config.headers).includes('csrf-token') && !Object.keys(config.headers.common || {}).includes('csrf-token')) {
       const res = await fetch(APPCUBE_API.CSRF_TOKEN, { method: 'POST' })
       const { result } = await res.json()

@@ -13,12 +13,12 @@ try {
   // If you need to create a new widget, you can leave the APPCUBE_WIDGET_ID env variable and below varaibles empty
   const id = APPCUBE_WIDGET_ID
   // For creating a new widget, you need to configure these property first:
-  let identifier = '' // Make sure the `identifier` is unique. e.g. t0000000000vF8747q4zR_WidgetName, the rule is `t + tenantId + _ + widgetName`
-  let name = '' // e.g. {"en_US":"Widget","zh_CN":"通用组件测试"}
-  let description = '' // e.g. {"en_US":"Widget","zh_CN":"通用组件测试"}
-  let categoryId = '' // e.g. 16f519d485e-328fa286-893e-43ea-830c-460a2ef178e5
-  let industryId = '' // e.g. 16c519d44af-361631af-9929-4822-a271-5dc702c81749
-  let scenariosId = '' // e.g. 00000000000000000001
+  let identifier = 't0000000000vF8747q4zR_CustomerCoupon' // Make sure the `identifier` is unique. e.g. t0000000000siw3nmxj9n_NewWidget, the rule is `t + tenantId + _ + widgetName`
+  let name = 'CustomerCoupon' // e.g.
+  let description = 'CustomerCoupon' // e.g. {"en_US":"Widget","zh_CN":"通用组件测试"}
+  let categoryId = '16f519d485e-328fa286-893e-43ea-830c-460a2ef178e5' // e.g. 16f519d485e-328fa286-893e-43ea-830c-460a2ef178e5
+  let industryId = '16c519d44af-361631af-9929-4822-a271-5dc702c81749' // e.g. 16c519d44af-361631af-9929-4822-a271-5dc702c81749
+  let scenariosId = '00000000000000000001'
 
   if (id) {
     const {
@@ -58,6 +58,7 @@ try {
     data: { responseMessage },
   } = await axios.post<UploadResult>(APPCUBE_API.WIDGET, form)
   if (responseMessage === 'Success') success(`${APPCUBE_DOMAIN}/studio/index.html#/admin/widget/detail/${APPCUBE_WIDGET_ID}`)
+  console.log(responseMessage)
 } catch (error: any) {
   error(error.response)
   throw Error(error)

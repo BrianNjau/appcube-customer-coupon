@@ -41,15 +41,15 @@ Content-Type: multipart/form-data; boundary=----WebKitFormBoundary7LAsFjEt1cITGD
 ------WebKitFormBoundary7LAsFjEt1cITGDye
 Content-Disposition: form-data; name="identifier"
 
-t{{$dotenv APPCUBE_TENANT_ID}}_Widget
+t{{$dotenv APPCUBE_TENANT_ID}}_t0000000000vF8747q4zR_CustomerCoupon
 ------WebKitFormBoundary7LAsFjEt1cITGDye
 Content-Disposition: form-data; name="name"
 
-{"zh_CN":"测试高级组件","en_US":"Widget"}
+{"zh_CN":"顾客优惠券","en_US":"CustomerCoupon"}
 ------WebKitFormBoundary7LAsFjEt1cITGDye
 Content-Disposition: form-data; name="description"
 
-{"zh_CN":"测试高级组件","en_US":"Widget"}
+{"zh_CN":"顾客优惠券","en_US":"CustomerCoupon"}
 ------WebKitFormBoundary7LAsFjEt1cITGDye
 Content-Disposition: form-data; name="file"; filename="Widget.zip"
 Content-Type: application/x-zip-compressed

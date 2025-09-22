@@ -6,7 +6,7 @@ export default React.memo(function ErrorFallback({ error, resetErrorBoundary }: 
   const { t } = useTranslation()
 
   return (
-    <div role="alert" className="flex flex-col h-screen bg-blue-gray-800 text-gray-800 items-center">
+    <div role="alert" className="flex flex-col h-screen bg-blue-gray-800 text-gray-900 items-center">
       <div className="rounded-b bg-red-50 border-t-4 border-red-500 mt-4 p-4 w-2/3">
         <div className="flex items-center justify-between">
           <h1 className="font-bold text-xl text-red-500">{t('app_error_dialog')}</h1>

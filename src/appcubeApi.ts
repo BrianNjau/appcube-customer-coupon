@@ -6,6 +6,7 @@ const APPCUBE_API = {
   WIDGET: `/magno/gallery/asset/widget`,
   SCRIPT_METADATA: `/u-route/baas/metadata/v1.0/Script/`,
   SCRIPT_DATA: `/u-route/baas/data/v1.0/query/Script`,
+  GET_MERCHANTS: `/service/HKIC__merchantCouponCustomer/1.0.0/dm-reverse-proxy`,
 }
 
 export default APPCUBE_API

@@ -41,6 +41,7 @@
     "i18next": "^21.9.2",
     "i18next-browser-languagedetector": "^6.1.5",
     "jotai": "^1.9.1",
+    "lucide-react": "^0.542.0",
     "ramda": "^0.28.0",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
@@ -79,6 +80,7 @@
     "typescript": "^4.8.4",
     "unocss": "^0.46.2",
     "vite": "^3.2.2",
+    "vite-plugin-style-import": "^2.0.0",
     "zip-dir": "^2.0.0"
   }
 }

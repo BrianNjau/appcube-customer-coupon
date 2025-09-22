@@ -14,7 +14,7 @@ Widget = StudioWidgetWrapper.extend({
         script.setAttribute('src', src)
         document.head.appendChild(script)
       }
-      importModule(widgetBasePath + 'dist/index.js')
+      importModule(widgetBasePath + 'index.js')
     }
   },
 })
